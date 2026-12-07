@@ -1,0 +1,13 @@
+{
+  "name": "billypod-student-innovation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Billypod Student Innovation programme website",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
